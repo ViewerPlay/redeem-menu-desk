@@ -5,8 +5,8 @@ spend Bits on your sounds, pictures, clips and scene changes, and this app plays
 vMix.
 
 **[Download the latest version](https://github.com/ViewerPlay/redeem-menu-desk/releases/latest/download/Redeem-Menu-Setup.exe)**
-Â· [Setup guide](https://viewerplay.com/redeem-menu/) Â· [Privacy](https://viewerplay.com/redeem-menu/privacy/)
-Â· [Terms](https://viewerplay.com/redeem-menu/terms/) Â· Support: support@viewerplay.com
+· [Setup guide](https://viewerplay.com/redeem-menu/) · [Privacy](https://viewerplay.com/redeem-menu/privacy/)
+· [Terms](https://viewerplay.com/redeem-menu/terms/) · Support: support@viewerplay.com
 
 ## Is it safe?
 
@@ -20,7 +20,7 @@ A fair question about anything you install on your streaming PC. Here's what the
   Twitch's own Bits box, and Twitch pays you.
 - **It installs without admin rights, in your Windows account only:** its program folder
   (`%LOCALAPPDATA%\Programs\Redeem Menu`), shortcuts on the Start menu and desktop, a Startup shortcut so it starts
-  with Windows (switch that off in Task Manager â†’ Startup apps), and an entry in Settings â†’ Apps to uninstall it.
+  with Windows (switch that off in Task Manager → Startup apps), and an entry in Settings → Apps to uninstall it.
 - **Only your PC can reach it.** The desk app and the overlay answer on this PC only, unless you tick *Show the
   overlay on another computer on my network* in Setup; that address carries a key.
 - **Your media stays on your PC.** The only pictures it uploads are small ones (192 pixels) of the pictures and
